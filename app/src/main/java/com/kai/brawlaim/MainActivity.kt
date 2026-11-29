@@ -1,4 +1,5 @@
 package com.kai.brawlaim
+
 import android.content.Intent
 import android.os.Bundle
 import android.provider.Settings
@@ -10,24 +11,28 @@ import androidx.appcompat.app.AppCompatActivity
 class MainActivity : AppCompatActivity() {
     override fun onCreate(s: Bundle?) {
         super.onCreate(s)
-        val ll = LinearLayout(this).apply {
+        val ll = LinearLayout(this).apply { 
             orientation = LinearLayout.VERTICAL
-            setPadding(48, 200, 48, 48)
+            setPadding(48, 200, 48, 48) 
         }
-        val title = TextView(this).apply {
-            text = "BrawlAim — Автоаим"; textSize = 22f
+        val title = TextView(this).apply { 
+            text = "BrawlAim запущен!" 
+            textSize = 22f 
         }
-        val btnAcc = Button(this).apply {
-            text = "1. Включить Accessibility (Спец. возможности)"
+        val btnAcc = Button(this).apply { 
+            text = "1. Включить Accessibility" 
         }
-        val btnGame = Button(this).apply {
-            text = "2. Запустить Brawl Stars"
+        val btnGame = Button(this).apply { 
+            text = "2. Запустить Brawl Stars" 
         }
-        ll.addView(title); ll.addView(btnAcc); ll.addView(btnGame)
+        
+        ll.addView(title)
+        ll.addView(btnAcc)
+        ll.addView(btnGame)
         setContentView(ll)
-
-        btnAcc.setOnClickListener {
-            startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
+        
+        btnAcc.setOnClickListener { 
+            startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) 
         }
         btnGame.setOnClickListener {
             val i = packageManager.getLaunchIntentForPackage("com.supercell.brawlstars")
