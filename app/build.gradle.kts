@@ -21,5 +21,4 @@ android {
 dependencies {
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.appcompat:appcompat:1.7.0")
-    implementation("com.quickbirdstudios:opencv:4.5.3.0")
 }
