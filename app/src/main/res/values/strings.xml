@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BrawlAim</string>
+    <string name="service_desc">Автоаим для Brawl Stars</string>
+</resources>
